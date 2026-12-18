@@ -19,5 +19,5 @@ Requerimientos no funcionales (RNF)
 •	RNF-03. Usabilidad: menús numerados con mensajes claros de confirmación, aviso y error.
 •	RNF-04. Mantenibilidad: separación clara por entidades (Cliente, Vehiculo, Mecanico, OrdenServicio) y métodos de apoyo.
 3. Diagrama de flujo
- ![Diagrama de flujo](diagrama.png)
+ ![Diagrama de flujo](Autoflowss%20Service%20Management%20Platform-2026-12-18-032732.png)
 
